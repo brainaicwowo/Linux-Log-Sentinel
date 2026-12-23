@@ -48,16 +48,6 @@ When an IP address exceeds the configured failed-login threshold within the dete
 
 ---
 
-## 📂 Project Structure
-
-Linux-Log-Sentinel/
-├── sentinel.py       # Main detection and monitoring script
-├── alerts.json       # Generated security alerts (created at runtime)
-├── .gitignore        # Git ignore configuration
-└── README.md         # Project documentation
-
----
-
 ## ⚙️ Requirements
 
 Before installing and running the project, make sure you have:
